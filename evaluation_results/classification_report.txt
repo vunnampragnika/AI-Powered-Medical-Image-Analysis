@@ -1,0 +1,27 @@
+Chest X-ray model evaluation
+Model: C:\Users\Pragnika vunnam\OneDrive\Desktop\AI_Medical_Image_Analysis\models\chest_xray_mobilenetv2_improved.keras
+Dataset: C:\Users\Pragnika vunnam\OneDrive\Desktop\AI_Medical_Image_Analysis\dataset\Chest X-Ray Images\chest_xray\test
+Test images: 624
+Class order: ['NORMAL', 'PNEUMONIA']
+Threshold: 0.5
+
+Accuracy:  0.8205
+Precision (class 1 - PNEUMONIA): 0.7945
+Recall (class 1 - PNEUMONIA):    0.9615
+F1-score (class 1 - PNEUMONIA):   0.8701
+
+Confusion matrix (rows=true, columns=predicted):
+[[137  97]
+ [ 15 375]]
+
+              precision    recall  f1-score   support
+
+      NORMAL     0.9013    0.5855    0.7098       234
+   PNEUMONIA     0.7945    0.9615    0.8701       390
+
+    accuracy                         0.8205       624
+   macro avg     0.8479    0.7735    0.7900       624
+weighted avg     0.8346    0.8205    0.8100       624
+
+
+Note: These are test-set metrics for an educational prototype, not evidence of clinical readiness.

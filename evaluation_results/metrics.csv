@@ -1,0 +1,9 @@
+metric,value
+test_image_count,624
+threshold,0.5
+accuracy,0.820513
+precision_class_1,0.794492
+recall_class_1,0.961538
+f1_score_class_1,0.870070
+class_0_name,NORMAL
+class_1_name,PNEUMONIA
